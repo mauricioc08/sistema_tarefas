@@ -114,7 +114,7 @@ const TaskList: React.FC = () => {
 
     return (
         <div className="container">
-            <h1>Sistema de Tarefas</h1>
+            <h1>Sistema de Tarefas 2</h1>
             <ul className="task-list">
                 {tarefas.map((tarefa, index) => (
                     <li
